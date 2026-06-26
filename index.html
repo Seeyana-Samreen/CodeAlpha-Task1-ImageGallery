@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumen Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+    <header class="topbar">
+        <div class="topbar-inner container">
+            <div class="brand">
+                <div class="brand-mark">L</div>
+                <div>
+                    <p class="brand-name">Lumen Gallery</p>
+                    <p class="brand-tag">Clean image exploration for modern teams</p>
+                </div>
+            </div>
+            <button id="themeToggle" class="theme-switch" type="button" aria-label="Toggle theme">
+                <span class="theme-icon theme-icon-sun">☀</span>
+                <span class="theme-icon theme-icon-moon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="hero container">
+            <div class="hero-copy">
+                <p class="eyebrow">Image discovery</p>
+                <h1>Explore beautiful imagery with sharp clarity and calm color.</h1>
+                <p class="hero-text">Lumen Gallery is designed for recruiters and product teams who value a crisp, professional frontend experience.</p>
+            </div>
+            <div class="hero-actions">
+                <div class="search-box">
+                    <label class="sr-only" for="searchInput">Search images</label>
+                    <input id="searchInput" type="search" placeholder="Search by title..." autocomplete="off">
+                </div>
+                <div class="filters" role="group" aria-label="Category filters">
+                    <button class="filter-btn active" data-filter="all" type="button">All</button>
+                    <button class="filter-btn" data-filter="nature" type="button">Nature</button>
+                    <button class="filter-btn" data-filter="city" type="button">City</button>
+                    <button class="filter-btn" data-filter="animals" type="button">Animals</button>
+                    <button class="filter-btn" data-filter="technology" type="button">Technology</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section container">
+            <div id="galleryGrid" class="gallery-grid"></div>
+            <div id="emptyState" class="empty-state" hidden>
+                <p>No results found in Lumen Gallery</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="lightbox" class="lightbox" hidden>
+        <div id="lightboxOverlay" class="lightbox-overlay"></div>
+        <div class="lightbox-panel" role="dialog" aria-modal="true" aria-label="Image details">
+            <button id="closeLightbox" class="lightbox-close" type="button" aria-label="Close lightbox">×</button>
+            <button id="prevImage" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image">←</button>
+            <div class="lightbox-content">
+                <img id="lightboxImage" class="lightbox-image" src="" alt="">
+                <div class="lightbox-details">
+                    <span id="lightboxCategory" class="lightbox-badge"></span>
+                    <h2 id="lightboxTitle"></h2>
+                </div>
+            </div>
+            <button id="nextImage" class="lightbox-nav lightbox-next" type="button" aria-label="Next image">→</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>© 2026 Lumen Gallery. Built for CodeAlpha.</p>
+            <p>Sharp, clean, recruiter-ready UI.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
